@@ -1,0 +1,55 @@
+# 채널 상태
+
+마지막 검사: 2026-11-29 10:15 KST
+
+
+## US Local News & Life
+
+| 결과 | 채널 | 비고 |
+|---|---|---|
+| ✅ 포함 | CBS News New York | US Local News · 1.8s |
+| ✅ 포함 | CBS News Los Angeles | US Local News · 1.8s |
+| ✅ 포함 | CBS News Chicago | US Local News · 1.8s |
+| ✅ 포함 | CBS News Bay Area | US Local News · 1.9s |
+| ✅ 포함 | CBS News Boston | US Local News · 2.3s |
+| ✅ 포함 | CBS News Philadelphia | US Local News · 1.9s |
+| ✅ 포함 | CBS News Miami | US Local News · 1.5s |
+| 💤 예비 | CBS News Colorado | 살아있음, 정원 초과 |
+| 💤 예비 | CBS News Detroit | 살아있음, 정원 초과 |
+| 💤 예비 | CBS News Minnesota | 살아있음, 정원 초과 |
+| 💤 예비 | CBS News Baltimore | 살아있음, 정원 초과 |
+| 💤 예비 | CBS News Pittsburgh | 살아있음, 정원 초과 |
+| 💤 예비 | CBS News Sacramento | 살아있음, 정원 초과 |
+| 💤 예비 | News 12 New York | 살아있음, 정원 초과 |
+| 💤 예비 | KTVU FOX 2 San Francisco | 살아있음, 정원 초과 |
+| 💤 예비 | FOX 35 Orlando | 살아있음, 정원 초과 |
+| 💤 예비 | ABC 7 Denver | 살아있음, 정원 초과 |
+| 💤 예비 | ABC 10 San Diego | 살아있음, 정원 초과 |
+| 💤 예비 | LiveNOW from FOX | 살아있음, 정원 초과 |
+| ❌ 제외 | Localish | http 403 |
+| ✅ 포함 | TODAY All Day | US Daily Life · 1.8s |
+| ✅ 포함 | NBC LX Home | US Daily Life · 1.1s |
+| ✅ 포함 | The Weather Channel | US Daily Life · 1.7s |
+| 💤 예비 | FOX Weather | 살아있음, 정원 초과 |
+| 💤 예비 | America's Test Kitchen | 살아있음, 정원 초과 |
+| 💤 예비 | Tastemade | 살아있음, 정원 초과 |
+| 💤 예비 | PBS Antiques Road Trip | 살아있음, 정원 초과 |
+| 💤 예비 | WeatherNation | 살아있음, 정원 초과 |
+
+## Japan
+
+| 결과 | 채널 | 비고 |
+|---|---|---|
+| ✅ 포함 | NHK General TV | Japan · 1.1s |
+| ✅ 포함 | Nippon TV | Japan · 2.2s |
+| ✅ 포함 | TV Asahi | Japan · 2.1s |
+| ✅ 포함 | Fuji TV | Japan · 2.1s |
+| ✅ 포함 | TV Tokyo | Japan · 1.9s |
+| ✅ 포함 | NHK World-Japan | Japan · 1.7s |
+| ✅ 포함 | NHK World Premium | Japan · 0.6s |
+| ✅ 포함 | Weathernews | Japan · 0.5s |
+| ✅ 포함 | YTS Yamagata TV | Japan · 1.0s |
+| ✅ 포함 | Sakuranbo TV | Japan · 1.1s |
+| 💤 예비 | TV-U Yamagata | 살아있음, 정원 초과 |
+| 💤 예비 | Shop Channel | 살아있음, 정원 초과 |
+| 💤 예비 | GSTV | 살아있음, 정원 초과 |

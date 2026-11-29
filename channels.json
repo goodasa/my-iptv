@@ -1,0 +1,201 @@
+{
+  "_설명": "그룹마다 후보를 우선순위 순서로 적어둡니다. 매일 검사해서 살아있는 채널을 위에서부터 quota 개수만큼 담습니다. match는 iptv-org 스트림 제목(정규식, 대소문자 무시)입니다.",
+  "groups": [
+    {
+      "id": "us",
+      "title": "US Local News & Life",
+      "quota": 10,
+      "sections": [
+        {
+          "name": "US Local News",
+          "quota": 7,
+          "candidates": [
+            {
+              "name": "CBS News New York",
+              "match": "^CBS News New York$"
+            },
+            {
+              "name": "CBS News Los Angeles",
+              "match": "^CBS News Los Angeles$"
+            },
+            {
+              "name": "CBS News Chicago",
+              "match": "^CBS News Chicago$"
+            },
+            {
+              "name": "CBS News Bay Area",
+              "match": "^CBS News Bay Area$"
+            },
+            {
+              "name": "CBS News Boston",
+              "match": "^CBS News Boston$"
+            },
+            {
+              "name": "CBS News Philadelphia",
+              "match": "^CBS News Philadelphia$"
+            },
+            {
+              "name": "CBS News Miami",
+              "match": "^CBS News Miami$"
+            },
+            {
+              "name": "CBS News Colorado",
+              "match": "^CBS News Colorado$"
+            },
+            {
+              "name": "CBS News Detroit",
+              "match": "^CBS News Detroit$"
+            },
+            {
+              "name": "CBS News Minnesota",
+              "match": "^CBS News Minnesota$"
+            },
+            {
+              "name": "CBS News Baltimore",
+              "match": "^CBS News Baltimore$"
+            },
+            {
+              "name": "CBS News Pittsburgh",
+              "match": "^CBS News Pittsburgh$"
+            },
+            {
+              "name": "CBS News Sacramento",
+              "match": "^CBS News Sacramento$"
+            },
+            {
+              "name": "News 12 New York",
+              "match": "^News 12 New York$"
+            },
+            {
+              "name": "KTVU FOX 2 San Francisco",
+              "match": "^FOX 2 San Francisco"
+            },
+            {
+              "name": "FOX 35 Orlando",
+              "match": "^FOX 35 Orlando"
+            },
+            {
+              "name": "ABC 7 Denver",
+              "match": "^ABC 7 Denver"
+            },
+            {
+              "name": "ABC 10 San Diego",
+              "match": "^ABC 10 San Diego"
+            },
+            {
+              "name": "LiveNOW from FOX",
+              "match": "^LiveNOW from FOX$"
+            }
+          ]
+        },
+        {
+          "name": "US Daily Life",
+          "quota": 3,
+          "candidates": [
+            {
+              "name": "Localish",
+              "match": "^Localish$"
+            },
+            {
+              "name": "TODAY All Day",
+              "match": "^TODAY All Day$"
+            },
+            {
+              "name": "NBC LX Home",
+              "match": "^NBC LX Home$"
+            },
+            {
+              "name": "The Weather Channel",
+              "match": "^The Weather Channel$"
+            },
+            {
+              "name": "FOX Weather",
+              "match": "^fox weather$"
+            },
+            {
+              "name": "America's Test Kitchen",
+              "match": "^Americas? Test Kitchen$|^America's Test Kitchen$"
+            },
+            {
+              "name": "Tastemade",
+              "match": "^Tastemade$"
+            },
+            {
+              "name": "PBS Antiques Road Trip",
+              "match": "Antiques Road Trip$"
+            },
+            {
+              "name": "WeatherNation",
+              "match": "^WeatherNation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jp",
+      "title": "Japan",
+      "quota": 10,
+      "sections": [
+        {
+          "name": "Japan",
+          "quota": 10,
+          "candidates": [
+            {
+              "name": "NHK General TV",
+              "match": "^NHK General TV"
+            },
+            {
+              "name": "Nippon TV",
+              "match": "^Nippon TV$"
+            },
+            {
+              "name": "TV Asahi",
+              "match": "^TV Asahi"
+            },
+            {
+              "name": "Fuji TV",
+              "match": "^Fuji TV"
+            },
+            {
+              "name": "TV Tokyo",
+              "match": "^TV Tokyo$"
+            },
+            {
+              "name": "NHK World-Japan",
+              "match": "^NHK World-Japan"
+            },
+            {
+              "name": "NHK World Premium",
+              "match": "^NHK World Premium"
+            },
+            {
+              "name": "Weathernews",
+              "match": "^Weathernews"
+            },
+            {
+              "name": "YTS Yamagata TV",
+              "match": "^YTS Yamagata TV"
+            },
+            {
+              "name": "Sakuranbo TV",
+              "match": "^Sakuranbo TV"
+            },
+            {
+              "name": "TV-U Yamagata",
+              "match": "^TV-U Yamagata"
+            },
+            {
+              "name": "Shop Channel",
+              "match": "^Shop Channel"
+            },
+            {
+              "name": "GSTV",
+              "match": "^GSTV"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
