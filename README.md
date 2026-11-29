@@ -33,6 +33,7 @@
 - 그룹(section)마다 `quota` 개수만큼, **위에서부터 살아있는 채널**이 담깁니다.
 - 담긴 채널이 죽으면 바로 아래 예비 채널이 자동으로 들어옵니다.
 - 한 번 실패한 채널은 바로 빼지 않고, **2회 연속 실패**하면 뺍니다(깜빡이는 채널 대비).
+- 한국에서 막히는 채널은 후보에 `"skip": "이유"`를 붙이면 건너뜁니다 (예: Localish).
 - `match`는 iptv-org 스트림 제목(정규식)입니다. https://iptv-org.github.io 에서 제목을 찾을 수 있습니다.
 
 수정 후 GitHub 저장소의 **Actions → Update playlists → Run workflow**를 누르면 바로 반영됩니다.

@@ -118,6 +118,8 @@ def main():
     for g in config["groups"]:
         for sec in g["sections"]:
             for cand in sec["candidates"]:
+                if cand.get("skip"):
+                    continue
                 key = cand["name"]
                 rx = re.compile(cand["match"], re.I)
                 found = [
@@ -153,6 +155,9 @@ def main():
             picked = 0
             for cand in sec["candidates"]:
                 key = cand["name"]
+                if cand.get("skip"):
+                    report.append(f"| ⏭️ 건너뜀 | {key} | {cand['skip']} |")
+                    continue
                 ok_stream, reason = None, "iptv-org에 스트림 없음"
                 for i, s in enumerate(jobs[key]):
                     ok, why, sec_ = results[(key, i)]

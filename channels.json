@@ -94,7 +94,8 @@
           "candidates": [
             {
               "name": "Localish",
-              "match": "^Localish$"
+              "match": "^Localish$",
+              "skip": "한국에서 403 차단 (미국 서버에선 살아있음)"
             },
             {
               "name": "TODAY All Day",
