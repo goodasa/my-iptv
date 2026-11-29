@@ -10,6 +10,7 @@
 | 전체 20개 | `https://raw.githubusercontent.com/goodasa/my-iptv/main/playlists/all.m3u` |
 | 미국만 | `https://raw.githubusercontent.com/goodasa/my-iptv/main/playlists/us.m3u` |
 | 일본만 | `https://raw.githubusercontent.com/goodasa/my-iptv/main/playlists/jp.m3u` |
+| Kodi 전용 (전체 20개) | `https://raw.githubusercontent.com/goodasa/my-iptv/main/playlists/kodi.m3u` |
 
 현재 채널 상태는 [playlists/STATUS.md](playlists/STATUS.md)에서 볼 수 있습니다.
 
@@ -27,14 +28,27 @@ zsh mac/make-launcher.sh        # ~/Applications/My IPTV.app 생성 (all / us / 
 - 일본 민방 4개(NTV·아사히·후지·도쿄)는 Referer 헤더가 필요한데 IINA는 m3u 안의 설정을 무시합니다.
   실행 아이콘이 `--mpv-referrer`로 대신 넣어주므로, **IINA에서 URL을 직접 열면 이 4개는 안 나옵니다.**
 
-### 갤럭시 폴드3 — VLC (Play 스토어, 무료·광고 없음·오픈소스)
-1. VLC 실행 → 아래 **더보기(More)** → **새 스트림(New stream)**
-2. "전체 20개" 주소 붙여넣기 → 재생
-3. 한 번 넣은 주소는 같은 화면의 **최근 스트림 기록**에 남으니, 다음부터는 그걸 누르면 됩니다.
-4. 재생 화면의 **재생목록 아이콘**에서 채널(20개)을 골라 넘깁니다.
+### 갤럭시 폴드3 — Kodi (Play 스토어, 무료·광고 없음·오픈소스) ← 추천
+VLC는 m3u 안의 Referer 설정을 무시해서 일본 민방 4개(NTV·아사히·후지·도쿄)가 안 나옵니다.
+Kodi용 주소(`kodi.m3u`)는 헤더를 주소 안에 직접 넣어두어서 20개 모두 재생됩니다.
 
-> VLC는 채널 로고·편성표 같은 "TV 앱" 화면은 없고, 재생목록 형태입니다.
-> 일본 민방 4개가 VLC에서 안 나오면(Referer 미적용) 알려주세요.
+**Kodi 전용 주소:** `https://raw.githubusercontent.com/goodasa/my-iptv/main/playlists/kodi.m3u`
+
+1. Play 스토어에서 **Kodi** (XBMC Foundation) 설치 → 실행
+2. **애드온(Add-ons)** → **다운로드(Download)** → **PVR 클라이언트** → **PVR IPTV Simple Client** → **설치**
+3. 설치된 애드온 → **설정(Configure)** → 일반(General)
+   - 위치(Location): **원격 경로(Remote path)**
+   - M3U 플레이리스트 URL: 위의 Kodi 전용 주소
+4. 확인 → Kodi 재시작 → 메인 메뉴 **TV** → 채널 목록에서 선택
+5. 이후로는 Kodi → TV만 누르면 됩니다. 플레이리스트는 Kodi가 시작할 때 자동으로 새로 받아옵니다.
+
+### 폴드3 대안 — mpv (가벼운 플레이어, 맥의 IINA와 같은 엔진)
+1. Play 스토어에서 **mpv** (mpv-android) 설치
+2. 설정 → 고급(Advanced) → **mpv.conf 편집** → `referrer=https://mov3.co/` 한 줄 입력
+3. 메뉴의 **URL 열기** → "전체 20개" 주소(all.m3u)
+
+### 폴드3 — VLC
+일본 민방 4개를 뺀 16개는 VLC에서도 잘 나옵니다. 더보기 → 새 스트림 → all.m3u 주소.
 
 ## 채널 바꾸기
 
