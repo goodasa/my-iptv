@@ -81,12 +81,18 @@ def load_json_url(name):
         return json.load(r)
 
 
-def m3u_entry(item, group_title):
+def m3u_entry(item, group_title, kodi=False):
+    """kodi=True면 헤더를 주소 뒤 |Referer=...&User-Agent=... 형식으로 붙임 (Kodi 전용 문법)."""
     attrs = [f'tvg-id="{item.get("channel") or ""}"']
     if item.get("logo"):
         attrs.append(f'tvg-logo="{item["logo"]}"')
     attrs.append(f'group-title="{group_title}"')
     lines = [f'#EXTINF:-1 {" ".join(attrs)},{item["name"]}']
+    if kodi:
+        hdr = {"Referer": item.get("referrer"), "User-Agent": item.get("user_agent")}
+        hdr = "&".join(f"{k}={urllib.parse.quote(v, safe='')}" for k, v in hdr.items() if v)
+        lines.append(item["url"] + (f"|{hdr}" if hdr else ""))
+        return "\n".join(lines)
     if item.get("referrer"):
         lines.append(f'#EXTVLCOPT:http-referrer={item["referrer"]}')
     if item.get("user_agent"):
@@ -148,6 +154,7 @@ def main():
     report = [f"# 채널 상태\n\n마지막 검사: {now}\n"]
     playlists = {}
     new_state = {}
+    kodi_entries = []
     for g in config["groups"]:
         entries = []
         report.append(f"\n## {g['title']}\n\n| 결과 | 채널 | 비고 |\n|---|---|---|")
@@ -182,6 +189,7 @@ def main():
                         "logo": logos.get(ok_stream.get("channel")),
                     }
                     entries.append(m3u_entry(item, sec["name"]))
+                    kodi_entries.append(m3u_entry(item, sec["name"], kodi=True))
                     new_state[key] = {**{k: item[k] for k in ("url", "channel", "referrer", "user_agent")},
                                       "included": True, "fails": fails}
                     mark = "✅ 포함" if fails == 0 else "⚠️ 유지"
@@ -212,6 +220,7 @@ def main():
         (OUT / f"{gid}.m3u").write_text("#EXTM3U\n" + "\n".join(entries) + "\n")
         all_entries += entries
     (OUT / "all.m3u").write_text("#EXTM3U\n" + "\n".join(all_entries) + "\n")
+    (OUT / "kodi.m3u").write_text("#EXTM3U\n" + "\n".join(kodi_entries) + "\n")
     (OUT / "STATUS.md").write_text(report_text)
     state_path.write_text(json.dumps(new_state, ensure_ascii=False, indent=1) + "\n")
     print(f"저장 완료: {OUT}")
