@@ -221,7 +221,7 @@
   "referrer": null,
   "user_agent": null,
   "included": true,
-  "fails": 1
+  "fails": 0
  },
  "Nippon TV": {
   "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
