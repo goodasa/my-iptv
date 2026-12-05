@@ -301,7 +301,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 0
+  "fails": 1
  },
  "Shop Channel": {
   "url": "https://stream3.shopch.jp/HLS/master.m3u8",
