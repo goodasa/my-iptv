@@ -208,7 +208,7 @@
   "fails": 0
  },
  "WeatherNation": {
-  "url": "https://jmp2.uk/plu-61e9af6bfbbcc6000700119b.m3u8",
+  "url": "https://d16xlk626t29pt.cloudfront.net/ABR.m3u8",
   "channel": null,
   "referrer": null,
   "user_agent": null,
