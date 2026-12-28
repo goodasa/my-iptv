@@ -161,7 +161,7 @@
  },
  "NBC LX Home": {
   "url": "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8",
-  "channel": "NBCLX.us",
+  "channel": "NBCLXHome.us",
   "referrer": null,
   "user_agent": null,
   "included": true,
