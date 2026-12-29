@@ -200,7 +200,7 @@
   "fails": 0
  },
  "PBS Antiques Road Trip": {
-  "url": "https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8",
+  "url": "https://jmp2.uk/plu-6364f6cd308d210007b5eee9.m3u8",
   "channel": "AntiquesRoadTrip.us",
   "referrer": null,
   "user_agent": null,
@@ -277,7 +277,7 @@
   "referrer": null,
   "user_agent": null,
   "included": true,
-  "fails": 0
+  "fails": 1
  },
  "YTS Yamagata TV": {
   "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
