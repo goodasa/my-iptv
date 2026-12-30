@@ -93,7 +93,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 0
+  "fails": 1
  },
  "CBS News Sacramento": {
   "url": "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8",
@@ -157,7 +157,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 2
+  "fails": 3
  },
  "NBC LX Home": {
   "url": "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8",
@@ -189,7 +189,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 2
+  "fails": 3
  },
  "Tastemade": {
   "url": "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8",
