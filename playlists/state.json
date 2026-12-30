@@ -93,7 +93,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 1
+  "fails": 0
  },
  "CBS News Sacramento": {
   "url": "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8",
@@ -156,8 +156,8 @@
   "channel": "TODAYAllDay.us",
   "referrer": null,
   "user_agent": null,
-  "included": true,
-  "fails": 1
+  "included": false,
+  "fails": 2
  },
  "NBC LX Home": {
   "url": "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8",
@@ -180,7 +180,7 @@
   "channel": "FoxWeather.us",
   "referrer": null,
   "user_agent": null,
-  "included": false,
+  "included": true,
   "fails": 0
  },
  "America's Test Kitchen": {
@@ -189,7 +189,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 1
+  "fails": 2
  },
  "Tastemade": {
   "url": "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8",
