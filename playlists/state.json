@@ -69,7 +69,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 1
+  "fails": 2
  },
  "CBS News Minnesota": {
   "url": "https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8",
@@ -77,7 +77,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 1
+  "fails": 2
  },
  "CBS News Baltimore": {
   "url": "https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8",
@@ -93,7 +93,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 3
+  "fails": 4
  },
  "CBS News Sacramento": {
   "url": "https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8",
@@ -157,7 +157,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 5
+  "fails": 6
  },
  "NBC LX Home": {
   "url": "https://dn7vkzd5khpp3.cloudfront.net/master.m3u8",
@@ -189,7 +189,7 @@
   "referrer": null,
   "user_agent": null,
   "included": false,
-  "fails": 5
+  "fails": 6
  },
  "Tastemade": {
   "url": "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8",
